@@ -1,0 +1,39 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(2, 5, 2, 0),
+    prodvers=(2, 5, 2, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('080404B0', [
+        StringStruct('CompanyName', ''),
+        StringStruct('FileDescription', 'PDF/PPT 批量打印助手'),
+        StringStruct('FileVersion', '2.5.2.0'),
+        StringStruct('InternalName', 'PDFPPT批量打印助手'),
+        StringStruct('OriginalFilename', 'PDFPPT批量打印助手_v2.5.2_20261112.exe'),
+        StringStruct('ProductName', 'PDF/PPT 批量打印助手'),
+        StringStruct('ProductVersion', '2.5.2.0'),
+        StringStruct('LegalCopyright', '')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)
+
+
+
+
+
+
+
+
+
+
+
